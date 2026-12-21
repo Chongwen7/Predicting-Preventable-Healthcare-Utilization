@@ -11,8 +11,8 @@ This project examines county-level preventable hospitalization rates and evaluat
 ## Key findings
 
 - State context matters: models using only within-state variation had limited predictive performance, while incorporating state information improved performance.
-- Average daily PM2.5 was the most consistent predictor across the modeling approaches.
-- Social connectedness, access to exercise opportunities, and healthcare infrastructure also showed meaningful associations with preventable hospitalization rates.
+- Average daily PM2.5 was the most consistent predictor across all models.
+- Social connectedness and healthcare infrastructure also showed meaningful associations with preventable hospitalization rates.
 
 These are observational findings and should not be interpreted as causal effects.
 
