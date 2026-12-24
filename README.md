@@ -21,3 +21,8 @@ These are observational findings and should not be interpreted as causal effects
 - **Author:** Chongwen Wang
 - **Affiliation:** Denison University
 - **Course:** DA352 Advanced Predictive Method
+
+## Repository Content
+- rendered final paper (index.html)
+- R codes used in my analysis. It includes detailed comments across the code explaining each step.
+- The dataset that is extracted from the original *County Health Rankings & Roadmaps* project. It contains acknowledgement, the variables used for analysis, the description, sources, and years for the variables.
