@@ -21,7 +21,3 @@ These are observational findings and should not be interpreted as causal effects
 - **Author:** Chongwen Wang
 - **Affiliation:** Denison University
 - **Course:** DA352 Advanced Predictive Method
-
-## Repository contents
-
-This repository hosts the rendered paper. Supporting analysis code and data files are not included.
